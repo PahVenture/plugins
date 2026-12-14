@@ -7,5 +7,21 @@
     "name": "Pah Venture US, LLC",
     "url": "https://messaging.pahventure.com/en/"
   },
-  "license": "MIT"
+  "icon": "./.claude-plugin/icon.png",
+  "homepage": "https://messaging.pahventure.com/en/",
+  "repository": "https://github.com/PahVenture/plugins",
+  "supportUrl": "https://messaging.pahventure.com/en/docs/",
+  "privacyPolicyUrl": "https://messaging.pahventure.com/en/legal/privacy/",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "whatsapp-business",
+    "messaging",
+    "inbox",
+    "customer-support",
+    "templates",
+    "coexistence",
+    "webhooks",
+    "ai-drafts"
+  ]
 }
