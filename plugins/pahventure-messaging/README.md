@@ -1,10 +1,10 @@
 # Pah Venture Messaging
 
-Official Claude plugin for **Pah Venture Messaging** by **Pah Venture US, LLC**. This plugin pairs five operational WhatsApp Business workflow skills with the official Pah Venture Messaging remote MCP connector so Claude can inspect and operate your authorized WhatsApp Business Cloud API and Business App Coexistence workspace across Chat, Cowork, and Claude Code.
+**Pah Venture Messaging** plugin by **Pah Venture US, LLC**. This plugin pairs five operational WhatsApp Business workflow skills with the Pah Venture Messaging remote MCP connector so Claude can inspect and operate your authorized WhatsApp Business Cloud API and Business App Coexistence workspace across Chat, Cowork, and Claude Code.
 
 ## Usage
 
-After connecting your Pah Venture Messaging workspace through OAuth, ask Claude in plain language to inspect connected WhatsApp Business lines, read recent customer conversations, search message history for an order or invoice reference, review approved message templates, or queue an AI reply draft for human review before sending. For outbound actions that send messages, remove templates or webhooks, block users, or adjust workspace access, Claude follows the bundled skills to check WhatsApp 24-hour customer service windows and confirm sensitive actions with you first.
+After signing in to your Pah Venture Messaging workspace through OAuth, ask Claude in plain language to inspect connected WhatsApp Business lines, read recent customer conversations, search message history for an order or invoice reference, review approved message templates, or queue an AI reply draft for human review before sending. For outbound actions that send messages, remove templates or webhooks, block users, or adjust workspace access, Claude follows the bundled skills to check WhatsApp 24-hour customer service windows and confirm sensitive actions with you first.
 
 ## Included Skills
 
@@ -28,7 +28,7 @@ This plugin does not execute local code and does not process payments or transfe
 
 ## Data and Privacy
 
-This plugin consists solely of Markdown workflow skills paired with the remote Pah Venture Messaging connector. When you invoke a tool, Claude sends only the parameters required for your request over HTTPS to your authorized **Pah Venture Messaging** workspace operated by **Pah Venture US, LLC** (Delaware, USA).
+This plugin consists solely of Markdown workflow skills paired with the remote Pah Venture Messaging connector. When you invoke a tool, Claude sends only the parameters required for your request to your authorized **Pah Venture Messaging** workspace operated by **Pah Venture US, LLC** (Delaware, USA).
 
 - [Documentation](https://messaging.pahventure.com/en/docs/)
 - [Privacy Policy](https://messaging.pahventure.com/en/legal/privacy/)

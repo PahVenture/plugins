@@ -1,7 +1,7 @@
 {
   "name": "pahventure-messaging",
   "displayName": "Pah Venture Messaging",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Send WhatsApp Business messages, inspect live inbox conversations, search history, queue Human-in-the-Loop AI reply drafts, create or delete approved templates, QR codes, and webhooks, manage media, moderate contacts and support tickets, and manage scoped workspace access via Pah Venture Messaging.",
   "author": {
     "name": "Pah Venture US, LLC",
@@ -10,8 +10,6 @@
   "icon": "./.claude-plugin/icon.png",
   "homepage": "https://messaging.pahventure.com/en/",
   "repository": "https://github.com/PahVenture/plugins",
-  "supportUrl": "https://messaging.pahventure.com/en/docs/",
-  "privacyPolicyUrl": "https://messaging.pahventure.com/en/legal/privacy/",
   "license": "MIT",
   "keywords": [
     "whatsapp",
