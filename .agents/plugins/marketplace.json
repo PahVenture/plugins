@@ -1,0 +1,17 @@
+{
+  "name": "pahventure-plugins",
+  "displayName": "Pah Venture Plugins",
+  "description": "Official Pah Venture agent plugins bundling workflow skills and remote MCP connectors for ChatGPT, Codex, Claude, Grok, and Hermes.",
+  "plugins": [
+    {
+      "name": "pahventure-messaging",
+      "source": {
+        "path": "./codex-plugins/pahventure-messaging"
+      },
+      "interface": {
+        "displayName": "Pah Venture Messaging",
+        "shortDescription": "WhatsApp Business API & Inbox"
+      }
+    }
+  ]
+}

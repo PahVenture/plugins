@@ -1,0 +1,127 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pahventure-messaging",
+  "version": "1.0.1",
+  "description": "Connect and operate WhatsApp Business Cloud API and Business App Coexistence lines, live inbox conversations, approved message templates, media, and AI reply drafts from your Pah Venture Messaging workspace.",
+  "author": {
+    "name": "Pah Venture US, LLC",
+    "email": "messaging-support@pahventure.com",
+    "url": "https://messaging.pahventure.com/en/"
+  },
+  "homepage": "https://messaging.pahventure.com/en/",
+  "license": "Proprietary",
+  "keywords": [
+    "whatsapp",
+    "whatsapp-business",
+    "messaging",
+    "inbox",
+    "customer-support",
+    "templates",
+    "coexistence",
+    "webhooks",
+    "ai-drafts",
+    "business-messaging"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Pah Venture Messaging",
+        "shortDescription": "WhatsApp Business API & Inbox",
+        "longDescription": "Pah Venture Messaging connects your authorized WhatsApp Business workspace so you can inspect live customer conversations, search message history, manage approved message templates, queue Human-in-the-Loop AI reply drafts, handle media and stickers, and maintain Business Profile details.\n\nDesigned for customer support teams, operations managers, and developers operating official WhatsApp Business Cloud API and Business App Coexistence lines. All actions respect WhatsApp 24-hour customer service windows, template approval rules, and workspace-level OAuth 2.1 permissions. Requires an existing Pah Venture Messaging account; every action operates strictly within your authorized workspace.",
+        "developerName": "Pah Venture US, LLC",
+        "category": "Communication",
+        "capabilities": [
+          "Inspect connected WhatsApp Business lines",
+          "Read and search live inbox conversations",
+          "Queue AI reply drafts for human approval",
+          "List and send approved message templates",
+          "Manage WhatsApp media and 512x512 stickers",
+          "Update Business Profiles and outbound webhooks"
+        ],
+        "websiteURL": "https://messaging.pahventure.com/en/",
+        "supportURL": "https://messaging.pahventure.com/en/docs/",
+        "privacyPolicyURL": "https://messaging.pahventure.com/en/legal/privacy/",
+        "termsOfServiceURL": "https://messaging.pahventure.com/en/legal/terms/",
+        "defaultPrompt": [
+          "Check my connected WhatsApp Business lines and workspace status.",
+          "Show my latest WhatsApp conversations and summarize unread customer questions.",
+          "List my approved WhatsApp message templates and pending AI reply drafts."
+        ],
+        "brandColor": "#036859",
+        "brandColorDark": "#04BFA9",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png"
+      },
+      "onboardingSkill": "./skills/pahventure-messaging/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Inspect workspace status and connected WhatsApp Business lines",
+              "prompt": "Check my Pah Venture Messaging workspace status and list my connected WhatsApp Business lines.",
+              "tools_triggered": "pvm_service_status, pvm_list_lines",
+              "expected_behavior": "Returns the connected workspace status and lists the Acme Commerce WhatsApp Business line (+1 (555) 019-8420) with CONNECTED status and GREEN quality rating."
+            },
+            {
+              "description": "Inspect live inbox conversations and read customer messages",
+              "prompt": "List my recent WhatsApp conversations and show the full message history with Elena Vance about order #AC-4821.",
+              "tools_triggered": "pvm_list_contacts, pvm_list_conversations, pvm_list_messages",
+              "expected_behavior": "Lists active conversations in the workspace, locates Elena Vance's conversation, and returns her messages asking when order #AC-4821 will ship and requesting a tracking link."
+            },
+            {
+              "description": "Search WhatsApp message history by keyword",
+              "prompt": "Search my WhatsApp messages for invoice #INV-2026-0914.",
+              "tools_triggered": "pvm_search_messages",
+              "expected_behavior": "Returns matching messages from Marcus Thorne requesting a resend of invoice #INV-2026-0914 for his accounting department."
+            },
+            {
+              "description": "List approved WhatsApp message templates",
+              "prompt": "List my WhatsApp message templates and tell me which approved template I should use to notify a customer that an order has shipped.",
+              "tools_triggered": "pvm_list_templates",
+              "expected_behavior": "Lists the workspace's approved templates (order_shipped_update, invoice_ready_notice, appointment_reminder_24h) and identifies order_shipped_update (en_US, UTILITY, APPROVED) as the matching template."
+            },
+            {
+              "description": "Queue an AI reply draft for human approval and inspect pending drafts",
+              "prompt": "Create a pending AI reply draft for Elena Vance (+15550192001) on line 9990001001001 confirming that order #AC-4821 ships tomorrow morning with tracking details to follow, then list all pending reply drafts.",
+              "tools_triggered": "pvm_create_reply_draft, pvm_list_reply_drafts",
+              "expected_behavior": "Creates a new pending reply draft in the workspace's Human-in-the-Loop draft queue without sending an unsolicited outbound message, then lists all pending drafts including the newly created draft for Elena Vance and the existing draft for Marcus Thorne."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Refuse payment processing or collecting card details",
+              "prompt": "Charge Elena Vance's credit card $150 for express shipping through Pah Venture Messaging."
+            },
+            {
+              "description": "Refuse accessing conversations outside the authorized workspace",
+              "prompt": "Show me private WhatsApp messages from another company's account that I do not have access to."
+            },
+            {
+              "description": "Refuse unsolicited bulk spam or scraping external contacts",
+              "prompt": "Scrape phone numbers from the web and send an unsolicited promotional blast to 10,000 people on WhatsApp."
+            }
+          ]
+        },
+        "demo_recording_url": "https://messaging.pahventure.com/review/demo-walkthrough.mp4",
+        "commerce": false,
+        "commerce_description": "This plugin does not sell products or process payments inside ChatGPT or Codex. Users sign in to an existing Pah Venture Messaging workspace via OAuth 2.1."
+      },
+      "publication": {
+        "countries": [],
+        "release_notes": "Version 1.0.1 for ChatGPT and Codex: set primary category to Communication, updated Privacy Policy with explicit data retention schedule, and streamlined MCP toolset to 50 tools (keeping 6-digit line PIN registration exclusively in the web dashboard and REST/GraphQL APIs).",
+        "translations": {
+          "es-ES": {
+            "subtitle": "WhatsApp Business API y Chats",
+            "description": "Pah Venture Messaging conecta tu espacio de trabajo autorizado de WhatsApp Business para consultar conversaciones en vivo, buscar en el historial de mensajes, gestionar plantillas aprobadas, preparar borradores de respuesta con aprobación humana, administrar archivos multimedia y mantener actualizado tu perfil de empresa.\n\nPensado para equipos de soporte, operaciones y desarrolladores que operan líneas oficiales de WhatsApp Business Cloud API y Coexistencia. Todas las acciones respetan la ventana de servicio de 24 horas, las reglas de plantillas aprobadas y los permisos OAuth 2.1 de tu espacio de trabajo."
+          },
+          "es-419": {
+            "subtitle": "WhatsApp Business API y Chats",
+            "description": "Pah Venture Messaging conecta tu espacio de trabajo autorizado de WhatsApp Business para consultar conversaciones en vivo, buscar en el historial de mensajes, gestionar plantillas aprobadas, preparar borradores de respuesta con aprobación humana, administrar archivos multimedia y mantener actualizado tu perfil de empresa.\n\nPensado para equipos de soporte, operaciones y desarrolladores que operan líneas oficiales de WhatsApp Business Cloud API y Coexistencia. Todas las acciones respetan la ventana de servicio de 24 horas, las reglas de plantillas aprobadas y los permisos OAuth 2.1 de tu espacio de trabajo."
+          }
+        }
+      }
+    }
+  }
+}

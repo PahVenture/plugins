@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "pahventure-messaging": {
+      "type": "streamable-http",
+      "url": "https://messaging.pahventure.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://messaging.pahventure.com/oauth/authorize",
+            "tokenUrl": "https://messaging.pahventure.com/oauth/token",
+            "registrationUrl": "https://messaging.pahventure.com/oauth/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
+    }
+  }
+}
